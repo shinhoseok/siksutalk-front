@@ -1,0 +1,326 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #eef2ff, #f8fafc);
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+}
+
+.card {
+  background: white;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.06);
+}
+
+.title {
+  margin-top: 20px;
+  margin-bottom: 20px;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.input-group {
+  margin-bottom: 12px;
+}
+
+.input {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  outline: none;
+}
+
+.input:focus {
+  border-color: #2563eb;
+}
+
+.btn {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #2563eb, #3b82f6);
+  color: white;
+  cursor: pointer;
+}
+
+.btn.small {
+  width: auto;
+  padding: 10px 16px;
+}
+
+.flex-between {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.list-item {
+  padding: 15px;
+  border-bottom: 1px solid #eee;
+  cursor: pointer;
+}
+
+.list-item:hover {
+  background: #f9fafb;
+}
+
+/* 로그인 전용 */
+.center {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 380px;
+}
+
+.logo{
+  display:flex;
+  align-items:center;
+  gap:8px;
+
+  font-size:20px;
+  font-weight:bold;
+}
+
+.logo-img{
+  width:36px;
+  height:36px;
+  border-radius:50%;
+  object-fit:cover;
+}
+
+.logo-top-icon {
+  text-align: center;
+  margin-bottom: 20px;
+  background-image: url('../assets/images/logo_codelabs.png');
+}
+
+.sub-links {
+  margin-top: 15px;
+  text-align: center;
+  font-size: 13px;
+}
+
+.sub-links a {
+  color: #2563eb;
+  text-decoration: none;
+}
+
+/* header */
+
+.header{
+  height:60px;
+  background:white;
+
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+
+  padding:0 24px;
+
+  border-bottom:1px solid #ddd;
+}
+
+.logo{
+  font-size:20px;
+  font-weight:bold;
+}
+
+.gnb{
+  display:flex;
+  gap:40px;
+}
+
+.menu-item{
+  position:relative;
+}
+
+.menu-item > span{
+  cursor:pointer;
+  font-weight:600;
+}
+
+.submenu{
+  display:none;
+
+  position:absolute;
+  top:30px;
+  left:0;
+
+  width:180px;
+
+  background:white;
+
+  border:1px solid #ddd;
+
+  box-shadow:0 3px 10px rgba(0,0,0,.1);
+}
+
+.submenu a{
+  display:block;
+  padding:12px;
+  text-decoration:none;
+  color:#333;
+}
+
+.submenu a:hover{
+  background:#f3f4f6;
+}
+
+.menu-item:hover .submenu{
+  display:block;
+}
+
+.mobile-btn{
+  display:none;
+}
+
+.container{
+  max-width:1200px;
+  margin:auto;
+  padding:20px;
+}
+
+/* board */
+
+.board-wrap,
+.form-wrap,
+.view-wrap{
+    max-width:1000px;
+    margin:40px auto;
+    background:#fff;
+    padding:24px;
+    border-radius:12px;
+}
+
+.board-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:20px;
+}
+
+.board-search{
+    display:flex;
+    gap:8px;
+    margin-bottom:20px;
+}
+
+.board-search input{
+    flex:1;
+}
+
+input,
+textarea{
+    width:100%;
+    padding:12px;
+    border:1px solid #ddd;
+    border-radius:8px;
+}
+
+.board-table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+.board-table th,
+.board-table td{
+    padding:14px;
+    border-bottom:1px solid #eee;
+}
+
+.board-table .title{
+    text-align:left;
+    cursor:pointer;
+}
+
+.form-row{
+    margin-bottom:16px;
+}
+
+.form-row label{
+    display:block;
+    margin-bottom:8px;
+    font-weight:600;
+}
+
+.btn-group{
+    display:flex;
+    gap:8px;
+    justify-content:flex-end;
+    margin-top:20px;
+}
+
+button{
+    border:none;
+    padding:10px 16px;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+.primary{
+    background:#2563eb;
+    color:white;
+}
+
+.pagination{
+    display:flex;
+    justify-content:center;
+    gap:6px;
+    margin-top:24px;
+}
+
+.pagination .active{
+    background:#2563eb;
+    color:white;
+}
+
+/* mobile */
+
+@media(max-width:768px){
+
+  .gnb{
+    display:none;
+  }
+
+  .mobile-btn{
+    display:block;
+  }
+
+  .mobile-menu{
+    background:white;
+    border-bottom:1px solid #ddd;
+  }
+
+  .mobile-title{
+    font-weight:bold;
+    padding:12px;
+  }
+
+  .mobile-menu a{
+    display:block;
+    padding:12px 24px;
+    text-decoration:none;
+    color:#333;
+  }
+
+  .board-table{
+    display:block;
+    overflow-x:auto;
+  }
+}
