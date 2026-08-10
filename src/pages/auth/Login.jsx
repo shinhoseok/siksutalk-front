@@ -6,37 +6,24 @@ import logo from "../../assets/images/logo_codelabs.png";
 export default function Login() {
   const navigate = useNavigate();
   const { login, loading, error } = useLogin();
-
   const [form, setForm] = useState({
     email: "",
     password: "",
   });
-
   const handleLogin = async () => {
     const result = await login(form);
-
     if (result.success) {
-      navigate("/siksu/list");
+      navigate("/user/list");
     }
   };
-
   return (
     <div className="center">
       <div className="card login-card">
-
         <div className="logo">
-          <img
-            src={logo}
-            alt="logo"
-            className="logo-img"
-          />
-          <span>
-            SIKSU-TALK
-          </span>
+          <img src={logo} alt="logo" className="logo-img"/>
+          <span>SIKSU-TALK</span>
         </div>
-
         <div className="title">로그인</div>
-
         <div className="input-group">
           <input
             className="input"
@@ -45,7 +32,6 @@ export default function Login() {
             onChange={(e) => setForm({ ...form, email: e.target.value })}
           />
         </div>
-
         <div className="input-group">
           <input
             className="input"
@@ -54,7 +40,6 @@ export default function Login() {
             onChange={(e) => setForm({ ...form, password: e.target.value })}
           />
         </div>
-
         <button onClick={handleLogin} disabled={loading} className="btn">
           {loading ? "로그인 중..." : "로그인"}
         </button>

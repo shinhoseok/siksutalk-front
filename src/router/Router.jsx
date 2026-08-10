@@ -4,7 +4,8 @@ import {
 
 import MainLayout from "../layouts/MainLayout";
 import Login from "../pages/auth/Login";
-import SiksuList from "../pages/siksu/SiksuList";
+import UserList from "../pages/admin/user/UserList";
+import CompanyList from "../pages/company/CompanyList";
 
 const router = createBrowserRouter([
   {
@@ -15,8 +16,12 @@ const router = createBrowserRouter([
     element: <MainLayout />,
     children: [
       {
-        path: "/siksu/list",
-        element: <SiksuList />
+        path: "/user/list",
+        element: <UserList />
+      }
+      ,{
+        path: "/company/list",
+        element: <CompanyList />
       }
     ]
   }

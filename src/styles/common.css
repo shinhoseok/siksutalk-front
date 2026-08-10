@@ -157,18 +157,18 @@ body {
 
 .submenu{
   display:none;
-
   position:absolute;
-  top:30px;
+  top:100%;
   left:0;
-
   width:180px;
-
   background:white;
-
   border:1px solid #ddd;
-
   box-shadow:0 3px 10px rgba(0,0,0,.1);
+}
+
+.menu-item:last-child .submenu{
+    left:auto;
+    right:0;
 }
 
 .submenu a{
